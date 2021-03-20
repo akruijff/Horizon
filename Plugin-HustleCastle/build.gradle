@@ -1,0 +1,98 @@
+plugins {
+    id 'java'
+    id 'maven-publish'
+    id 'signing'
+}
+
+group = "org.mazarineblue.horizon"
+version = '0.1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+    maven {
+        url 'https://oss.sonatype.org/content/repositories/snapshots/'
+    }
+}
+
+dependencies {
+    implementation 'org.mazarineblue.horizon:Horizon-Library:0.1.0-SNAPSHOT'
+    implementation 'org.mazarineblue.horizon:Horizon-Library-Server:0.1.0-SNAPSHOT'
+
+    implementation 'com.google.auto.service:auto-service-annotations:1.0.1'
+    annotationProcessor 'com.google.auto.service:auto-service:1.0.1'
+
+    implementation 'org.mazarineblue.horizon:Horizon-Library:0.1.0-SNAPSHOT'
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.8.1'
+    testImplementation 'org.junit.jupiter:junit-jupiter-params:5.8.1'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.8.1'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+java {
+    withJavadocJar()
+    withSourcesJar()
+}
+
+publishing {
+    publications {
+        mavenJava(MavenPublication) {
+            artifactId = 'Horizon-Plugin-HustleCastle'
+            from components.java
+            versionMapping {
+                usage('java-api') {
+                    fromResolutionOf('runtimeClasspath')
+                }
+                usage('java-runtime') {
+                    fromResolutionResult()
+                }
+            }
+            pom {
+                name = 'Horizon Server Library'
+                description = 'This plugin works with HustleCastle'
+                url = 'https://github.com/MazarineBlue/Horizon-Library/'
+                licenses {
+                    license {
+                        name = 'BSD-3-Clause'
+                        url = 'http://opensource.org/licenses/BSD-3-Clause'
+                    }
+                }
+                developers {
+                    developer {
+                        id = 'Alfatrion'
+                        name = 'Alex de Kruijff'
+                        email = 'alex.de.kruijff@mazarineblue.org'
+                    }
+                }
+                scm {
+                    connection = 'scm:svn:https://github.com/MazarineBlue/Horizon-Library/'
+                    developerConnection = 'scm:svn:https://github.com/MazarineBlue/Horizon-Library/'
+                    url = 'http://github.com/MazarineBlue/Horizon-Library/'
+                }
+            }
+            repositories {
+                maven {
+                    def releasesRepoUrl = 'https://oss.sonatype.org/service/local/staging/deploy/maven2/'
+                    def snapshotsRepoUrl = 'https://oss.sonatype.org/content/repositories/snapshots/'
+                    url = version.endsWith('SNAPSHOT') ? snapshotsRepoUrl : releasesRepoUrl
+                    credentials {
+                        username = ossrhUsername
+                        password = ossrhPassword
+                    }
+                }
+            }
+        }
+    }
+}
+
+signing {
+    sign publishing.publications.mavenJava
+}
+
+javadoc {
+    if(JavaVersion.current().isJava9Compatible()) {
+        options.addBooleanOption('html5', true)
+    }
+}

@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Horizon</string>
+    <string name="title_activity_settings">Settings</string>
+    <string name="notification_title">Notification_Title</string>
+    <string name="notification_text">Notification_Text</string>
+    <string name="accessibility_service_description">Accessibility Service Description</string>
+
+    <!-- Settings -->
+    <string name="server_header">Server</string>
+    <string name="permissions_header">Permissions</string>
+    <string name="target_header">Target</string>
+
+    <string name="server_key">server</string>
+    <string name="server_title">Server</string>
+
+    <string name="port_key">port</string>
+    <string name="port_title">Port</string>
+
+    <string name="show_on_canvas_key">show_on_canvas</string>
+    <string name="show_on_canvas_title">Show on canvas</string>
+    <string name="show_on_canvas_summary">Show screenshot on the server canvas</string>
+
+    <string name="accessibility_key">accessibility</string>
+    <string name="accessibility_title">Accessibility</string>
+    <string name="accessibility_summary">Perform UI actions and know the target app is open</string>
+
+    <string name="screenshots_key">screenshots</string>
+    <string name="screenshots_title">Screen recording</string>
+    <string name="screenshots_summary">The input for this app</string>
+
+    <string name="overlay_key">overlay</string>
+    <string name="overlay_title">Drawing on top</string>
+    <string name="overlay_summary">Draw the solutions on top of the target app</string>
+
+    <string name="target_app_key">target_app</string>
+    <string name="target_app_title">Target App</string>
+
+    <string name="target_plugin_key">target_plugin</string>
+    <string name="target_plugin_title">Target Plugin</string>
+
+    <string name="target_go_key">go</string>
+    <string name="target_go_title">Go!</string>
+    <string name="target_go_summary">Click here to open the target app (enable all the permissions first)</string>
+    <string name="canvas_description">This is the canvas to draw on</string>
+</resources>

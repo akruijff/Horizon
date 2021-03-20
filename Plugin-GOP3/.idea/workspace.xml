@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c62c7eaa-d043-4539-884c-715da512e29c" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules/Plugin-GOP3.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/Placeholder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/Command.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/pickers/RandomPicker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/predicate/A_RoyalFlushPredicate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/predicate/B_StraightFlushPredicate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/predicate/C_FourOfAKindPredicate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/predicate/D_FullHousePredicate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/predicate/E_FlushPredicate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/predicate/F_StraightPredicate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/predicate/G_ThreeOfAKindPredicate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/predicate/H_TwoPairPredicate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/predicate/I_OnePairPredicate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/predicate/J_HighCardPredicate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/predicate/Z_Checker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/rank/A_RoyalFlushRank.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/rank/B_StraightFlushRank.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/rank/C_FourOfAKindRank.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/rank/D_FullHouseRank.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/rank/E_FlushRank.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/rank/F_StraightRank.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/rank/G_ThreeOfAKindRank.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/rank/H_TwoPairRank.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/rank/I_OnePairRank.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/rank/J_HighCardRank.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/rank/Y_Ranker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/entities/Card.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/entities/Deck.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/entities/Hand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/entities/Picker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/entities/Table.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/TestServer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rank/E_FlushRankTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rank/F_StraightRankTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rank/G_ThreeOfAKindRankTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rank/H_TwoPairRankTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rank/I_OnePairRankTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rank/J_HighCardRankTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/A_RoyalFlushPredicateTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/B_StraightFlushPredicateTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/C_FourOfAKindPredicateTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/D_FullHousePredicateTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/E_FlushPredicateTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/F_StraightPredicateTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/G_ThreeOfAKindPredicateTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/H_TwoPairPredicateTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/I_OnePairPredicateTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/J_HighCardPredicateTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../AndroidApp/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../AndroidApp/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Plugin-HustleCastle/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/../Plugin-HustleCastle/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Plugin-HustleCastle/src/main/java/org/mazarineblue/horizon/plugin/com/my/hc/kingdom/simulator/HustleCastlePlugin.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Plugin-HustleCastle/src/main/java/org/mazarineblue/horizon/plugin/com/my/hc/kingdom/simulator/HustleCastlePlugin.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view />
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JUnit5 Test Class" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectId" id="1stmRvqU9y9vTJeoZ3HTj4MaNpQ" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
+    <property name="android.sdk.path" value="$USER_HOME$/AppData/Local/Android/Sdk" />
+    <property name="com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary" value="JUnit5" />
+    <property name="com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5" value="" />
+    <property name="extract.method.default.visibility" value="private" />
+    <property name="last_directory_selection" value="$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction" />
+    <property name="settings.editor.selected.configurable" value="preferences.lookFeel" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="org.mazarineblue.horizon.plugins.gop3.version2" />
+      <recent name="org.mazarineblue.horizon.gop3.entities" />
+    </key>
+    <key name="CreateTestDialog.Recents.Supers">
+      <recent name="" />
+    </key>
+    <key name="MoveInnerDialog.RECENTS_KEY">
+      <recent name="org.mazarineblue.horizon.plugins.gop3.version2.appliction.rules" />
+      <recent name="org.mazarineblue.horizon.gop3.entities" />
+    </key>
+    <key name="CreateTestDialog.RecentsKey">
+      <recent name="org.mazarineblue.horizon.plugins.gop3.version2.appliction.rules" />
+      <recent name="org.mazarineblue.horizon.gop3.entities.rules" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="org.mazarineblue.horizon.plugins.gop3.version2.appliction.rank" />
+      <recent name="org.mazarineblue.horizon.plugins.gop3.version2.appliction.rules.rank" />
+      <recent name="org.mazarineblue.horizon.plugins.gop3.version2.appliction.rules" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Gradle.F_StraightRankTest">
+    <configuration name="F_StraightRankTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="--tests &quot;org.mazarineblue.horizon.plugins.gop3.version2.appliction.rank.F_StraightRankTest&quot;" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="G_ThreeOfAKindRankTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="--tests &quot;org.mazarineblue.horizon.plugins.gop3.version2.appliction.rank.G_ThreeOfAKindRankTest&quot;" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="H_TwoPairRankTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="--tests &quot;org.mazarineblue.horizon.plugins.gop3.version2.appliction.rank.H_TwoPairRankTest&quot;" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="I_OnePairRankTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="--tests &quot;org.mazarineblue.horizon.plugins.gop3.version2.appliction.rank.I_OnePairRankTest&quot;" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="Tests in 'org.mazarineblue.horizon.plugins.gop3.version2.appliction.rank'" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="--tests &quot;org.mazarineblue.horizon.plugins.gop3.version2.appliction.rank.*&quot;" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Gradle.I_OnePairRankTest" />
+      <item itemvalue="Gradle.H_TwoPairRankTest" />
+      <item itemvalue="Gradle.G_ThreeOfAKindRankTest" />
+      <item itemvalue="Gradle.Tests in 'org.mazarineblue.horizon.plugins.gop3.version2.appliction.rank'" />
+      <item itemvalue="Gradle.F_StraightRankTest" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Gradle.F_StraightRankTest" />
+        <item itemvalue="Gradle.G_ThreeOfAKindRankTest" />
+        <item itemvalue="Gradle.Tests in 'org.mazarineblue.horizon.plugins.gop3.version2.appliction.rank'" />
+        <item itemvalue="Gradle.H_TwoPairRankTest" />
+        <item itemvalue="Gradle.I_OnePairRankTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c62c7eaa-d043-4539-884c-715da512e29c" name="Default Changelist" comment="" />
+      <created>1621700258375</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1621700258375</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="oldMeFiltersMigrated" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version1/entities/Main.java</url>
+          <line>15</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version1/application/rules/I_OnePairRule.java</url>
+          <line>12</line>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version1/application/rules/CardProviders.java</url>
+          <line>19</line>
+          <option name="timeStamp" value="14" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version1/application/rules/CardProviders.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="15" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/Main.java</url>
+          <line>41</line>
+          <option name="timeStamp" value="18" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/Main.java</url>
+          <line>32</line>
+          <option name="timeStamp" value="23" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rank/J_HighCardRankTest.java</url>
+          <line>33</line>
+          <option name="timeStamp" value="28" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/rank/Y_Ranker.java</url>
+          <line>66</line>
+          <option name="timeStamp" value="34" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rank/I_OnePairRankTest.java</url>
+          <line>33</line>
+          <option name="timeStamp" value="37" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rank/H_TwoPairRankTest.java</url>
+          <line>22</line>
+          <option name="timeStamp" value="40" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rank/F_StraightRankTest.java</url>
+          <line>45</line>
+          <option name="timeStamp" value="45" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rank/F_StraightRankTest.java</url>
+          <line>22</line>
+          <option name="timeStamp" value="46" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/rank/Y_Ranker.java</url>
+          <line>36</line>
+          <option name="timeStamp" value="47" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/mazarineblue/horizon/plugins/gop3/version2/appliction/rules/rank/Y_Ranker.java</url>
+          <line>34</line>
+          <option name="timeStamp" value="49" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Plugin_GOP3$Tests_in__org_mazarineblue_horizon_plugins_gop3_.ic" NAME="Tests in 'org.mazarineblue.horizon.plugins.gop3' Coverage Results" MODIFIED="1621880657875" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
+    <SUITE FILE_PATH="coverage/Plugin_GOP3$H_TwoPairRankTest.ic" NAME="H_TwoPairRankTest Coverage Results" MODIFIED="1623744148822" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
+    <SUITE FILE_PATH="coverage/Plugin_GOP3$J_HighCardRankTest.ic" NAME="J_HighCardRankTest Coverage Results" MODIFIED="1623741927587" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
+  </component>
+</project>

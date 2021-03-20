@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="d99c311a-08aa-4a64-9ad7-b0e0d897d725" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../Client-Android/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Client-Android/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/FetchPluginNames.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/MonitorApp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/MonitorTaskStrategy.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/PluginSettings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/exceptions/CaptureScreenshotFailed.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/exceptions/ConnectionFailed.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/exceptions/DisconnectedFailed.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/exceptions/TooFewArguments.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/exceptions/UnsupportedInstruction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/exceptions/WritingFailed.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/ports/Command.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/ports/Connection.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/ports/Executor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/ports/ScreenshotCaptor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/util/BackgroundCommand.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/util/ConnectionWrappedTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/util/FloatScalar.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/util/InstructionExecutor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/application/util/InstructionMap.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/connection/ConnectionService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/connection/ConnectionToApp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/connection/ConnectionToServer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/connection/StreamService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/connection/StringInputStream.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/connection/StringOutputStream.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/entities/Figure.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/entities/Instruction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/entities/Pixels.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/entities/Point.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/entities/Rectangle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/entities/RectangleFigure.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/entities/Scalar.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/entities/Size.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/entities/Swipe.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/executor/Canvas.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/executor/ExecutorImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/executor/PixelsImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/executor/ports/TouchscreenConfiguration.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/ui/Config.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/ui/MainActivity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/ui/MainService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/ui/SettingsFragment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/ui/listeners/MultiplePreferenceChangeListener.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/ui/listeners/RequestPermissionOnChangeListener.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/ui/listeners/RequestScreenshotPermissionOnChangeListener.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/ui/permissions/AccessibilityPermission.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/ui/permissions/OverlayPermission.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/ui/permissions/Permission.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/ui/permissions/ScreenshotPermission.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/ui/util/MyListPreference.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Android/app/src/main/java/org/mazarineblue/horizon/client/android/ui/util/ToastUtil.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Client-Windows" beforeDir="false" afterPath="$PROJECT_DIR$/../Client-Windows" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/.idea/runConfigurations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/SwingServer.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/SwingServer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/application/Canvas.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/application/ports/Canvas.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/application/CanvasDummy.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/application/CanvasDummy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/application/CanvasManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/application/ports/CanvasManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/application/Scalar.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/application/ports/Scalar.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/application/ScalarMouseListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/application/ScalarMouseListener.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/application/ports/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/application/ports/UserInterface.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/main/CanvasPanel.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/main/CanvasPanel.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/main/MainConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/main/MainConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/main/MainFrame.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/main/MainFrame.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/main/MainPanel.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/main/MainPanel.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/plugins/ListPluginsConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/plugins/ListPluginsConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/plugins/ListPluginsPanel.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/plugins/ListPluginsPanel.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/util/ConstructorHelper.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/library/swing/ConstructorHelper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/util/JFrameUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/library/swing/JFrameUtil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/util/StringsModel.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/library/swing/StringsTableModel.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/util/validators/ColorInputVerifier.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/library/swing/validators/ColorInputVerifier.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/server/ui/util/validators/NumberInputVerifier.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/main/java/org/mazarineblue/horizon/library/swing/validators/NumberInputVerifier.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/test/java/org/mazarineblue/horizon/server/application/util/CanvasManagerStub.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/test/java/org/mazarineblue/horizon/server/application/util/CanvasManagerStub.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/test/java/org/mazarineblue/horizon/server/application/util/CanvasSpy.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/test/java/org/mazarineblue/horizon/server/application/util/CanvasSpy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Server/src/test/java/org/mazarineblue/horizon/server/application/util/UserInterfaceSpy.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Server/src/test/java/org/mazarineblue/horizon/server/application/util/UserInterfaceSpy.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectId" id="2EDkpuVB0TDZpip6jthAvhjuIq0" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d99c311a-08aa-4a64-9ad7-b0e0d897d725" name="Changes" comment="" />
+      <created>1662137737495</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1662137737495</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

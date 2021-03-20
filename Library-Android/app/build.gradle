@@ -1,0 +1,73 @@
+plugins {
+    id 'com.android.application'
+    id 'maven-publish'
+    id 'signing'
+}
+
+group = "org.mazarineblue.horizon"
+version = "0.1.0-SNAPSHOT"
+
+android {
+    compileSdkVersion 31
+    buildToolsVersion "30.0.3"
+
+    defaultConfig {
+        applicationId "org.mazarineblue.horizon.lib.android"
+        minSdkVersion 14
+        targetSdkVersion 31
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    lintOptions {
+        abortOnError false
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        url 'https://oss.sonatype.org/content/repositories/snapshots/'
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: "libs", include: ["*.jar"])
+    implementation 'androidx.appcompat:appcompat:1.4.1'
+    implementation 'org.mazarineblue.horizon:Horizon-Library:0.1.0-SNAPSHOT'
+
+//    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.8.2'
+//    testImplementation 'org.junit.jupiter:junit-jupiter-params:5.8.2'
+//    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.8.2'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.3'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.4.0'
+}
+
+subprojects {
+    publishing {
+        publications {
+            release(MavenPublication) {
+                from components.release
+            }
+            // Creates a Maven publication called “debug”.
+            debug(MavenPublication) {
+                from components.debug
+            }
+        }
+    }
+}
